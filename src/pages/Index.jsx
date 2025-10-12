@@ -308,18 +308,25 @@ const Index = () => {
 
   return (
     <div className="container mx-auto px-4 py-8 relative">
-      <h1 className="text-3xl font-bold mb-8 text-center">Bill Generator</h1>
+      <div className="text-center mb-8">
+        <h1 className="text-4xl font-bold mb-2 bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent drop-shadow-lg">
+          Bill Generator
+        </h1>
+        <p className="text-sm text-muted-foreground">
+          This WEB APP is Created by Akash Pattanayak, Mail Id.- akashpattanayak82@gmail.com
+        </p>
+      </div>
       <div className="fixed top-4 left-4 flex gap-2">
         <button
           onClick={clearForm}
-          className="bg-red-500 text-white p-2 rounded-full shadow-lg hover:bg-red-600"
+          className="bg-destructive text-destructive-foreground p-2 rounded-full btn-3d"
           aria-label="Clear Form"
         >
           <FiTrash2 size={24} />
         </button>
         <button
           onClick={fillDummyData}
-          className="bg-blue-500 text-white p-2 rounded-full shadow-lg hover:bg-blue-600"
+          className="bg-primary text-primary-foreground p-2 rounded-full btn-3d"
           aria-label="Fill with Dummy Data"
         >
           <FiEdit size={24} />
@@ -342,13 +349,13 @@ const Index = () => {
             },
           })
         }
-        className="fixed top-4 right-4 bg-green-500 text-white p-2 rounded-full shadow-lg hover:bg-green-600"
+        className="fixed top-4 right-4 bg-accent text-accent-foreground p-2 rounded-full btn-3d"
         aria-label="Switch to Receipt"
       >
         <FiFileText size={24} />
       </button>
       <div className="flex flex-col md:flex-row gap-8">
-        <div className="w-full md:w-1/2 bg-white p-6 rounded-lg shadow-md">
+        <div className="w-full md:w-1/2 bg-card p-6 rounded-lg card-3d">
           <form>
             <BillToSection
               billTo={billTo}
